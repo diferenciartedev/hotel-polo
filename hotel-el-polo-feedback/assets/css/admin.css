@@ -1,0 +1,131 @@
+/**
+ * Hotel El Polo Feedback — estilos del panel de administración.
+ */
+
+.elpolo-admin__intro {
+	margin: 16px 0 24px;
+	padding: 16px 20px;
+	background: #ffffff;
+	border: 1px solid #e2e4e7;
+	border-left: 4px solid #000000;
+	border-radius: 4px;
+}
+
+.elpolo-admin__intro p {
+	margin: 6px 0;
+}
+
+.elpolo-admin__intro code {
+	background: #f0f0f1;
+	padding: 3px 8px;
+	border-radius: 4px;
+	font-size: 13px;
+}
+
+/* Filtros */
+.elpolo-filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 14px;
+	margin: 18px 0 10px;
+	padding: 16px 18px;
+	background: #ffffff;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+}
+
+.elpolo-filters label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+}
+
+.elpolo-filters input,
+.elpolo-filters select {
+	min-height: 32px;
+}
+
+.elpolo-count {
+	color: #50575e;
+	font-style: italic;
+}
+
+/* Badges de satisfacción */
+.elpolo-badge {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	color: #ffffff;
+	background: #777777;
+}
+
+.elpolo-badge--score-1 {
+	background: #c0392b;
+}
+
+.elpolo-badge--score-2 {
+	background: #e67e22;
+}
+
+.elpolo-badge--score-3 {
+	background: #7f8c8d;
+}
+
+.elpolo-badge--score-4 {
+	background: #27ae60;
+}
+
+.elpolo-badge--score-5 {
+	background: #16a085;
+}
+
+/* Detalle */
+.elpolo-detail {
+	max-width: 760px;
+	margin-top: 16px;
+	border-collapse: collapse;
+	background: #ffffff;
+}
+
+.elpolo-detail th {
+	width: 240px;
+	text-align: left;
+	vertical-align: top;
+	padding: 12px 16px;
+	background: #f6f7f7;
+	border: 1px solid #e2e4e7;
+	font-size: 13px;
+	color: #1d2327;
+}
+
+.elpolo-detail td {
+	padding: 12px 16px;
+	border: 1px solid #e2e4e7;
+	font-size: 14px;
+	color: #3c434a;
+	word-break: break-word;
+}
+
+.elpolo-delete,
+.button-link-delete {
+	color: #b32d2e !important;
+}
+
+.elpolo-delete:hover,
+.button-link-delete:hover {
+	color: #dc3232 !important;
+}
+
+@media (max-width: 600px) {
+	.elpolo-filters {
+		flex-direction: column;
+		align-items: stretch;
+	}
+}
