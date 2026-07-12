@@ -23,4 +23,5 @@ $wpdb->query( "DROP TABLE IF EXISTS {$table_name}" );
 // Eliminar las opciones.
 delete_option( 'elpolo_feedback_general' );
 delete_option( 'elpolo_feedback_reviews' );
+delete_option( 'elpolo_feedback_questions' );
 delete_option( 'elpolo_feedback_db_version' );

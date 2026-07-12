@@ -4,7 +4,7 @@ Tags: encuesta, satisfaccion, reseñas, feedback, hotel
 Requires at least: 5.6
 Tested up to: 6.5
 Requires PHP: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,15 @@ para consultar, filtrar, exportar (CSV) y eliminar las respuestas recibidas.
    y `[elpolo_resenas]`.
 
 == Changelog ==
+
+= 1.1.0 =
+* Constructor de preguntas: agregar, editar, reordenar, eliminar y activar/desactivar preguntas.
+* Tipos de pregunta: caritas, opción única, opción múltiple, matriz de aspectos, texto corto y comentario.
+* Reseñas: lista dinámica de plataformas con logos preestablecidos (Google, Booking, TripAdvisor, Facebook, estrella) o logo propio por URL.
+* Textos de agradecimiento (positivo y neutral) configurables.
+* Selector de medios de WordPress para el logo.
+* CSS reforzado para evitar interferencias del tema (títulos gigantes, botones negros, mayúsculas).
+* Almacenamiento flexible de respuestas (JSON) y exportación CSV con columnas por pregunta.
 
 = 1.0.0 =
 * Versión inicial.

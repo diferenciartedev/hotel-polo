@@ -2,7 +2,8 @@
  * Hotel El Polo Feedback — estilos públicos.
  *
  * Diseño premium, minimalista y responsive.
- * Paleta: negro, blanco, gris claro. Ancho máximo 680px.
+ * Todo está fuertemente aislado bajo .elpolo-wrap para evitar que el
+ * tema activo interfiera (tamaños de título, botones negros, mayúsculas, etc.).
  */
 
 :root {
@@ -12,160 +13,236 @@
 	--elpolo-text: #121212;
 	--elpolo-muted: #666666;
 	--elpolo-line: #e5e5e5;
-	--elpolo-soft: #fafafa;
+	--elpolo-soft: #f6f6f6;
 	--elpolo-radius: 16px;
 	--elpolo-font: Arial, Helvetica, sans-serif;
 }
 
-/* Contenedor general */
-.elpolo-wrap {
+/* =====================================================================
+ * RESET DEFENSIVO — neutraliza estilos heredados del tema
+ * ================================================================== */
+.elpolo-wrap,
+.elpolo-wrap * {
 	box-sizing: border-box;
+}
+
+.elpolo-wrap {
+	display: block;
 	width: 100%;
 	max-width: 680px;
-	margin: 0 auto;
+	margin: 0 auto !important;
 	padding: 24px 16px;
 	font-family: var(--elpolo-font);
+	font-size: 15px;
 	color: var(--elpolo-text);
 	line-height: 1.6;
+	text-align: left;
+	letter-spacing: normal;
 }
 
-.elpolo-wrap *,
-.elpolo-wrap *::before,
-.elpolo-wrap *::after {
-	box-sizing: border-box;
+.elpolo-wrap h1,
+.elpolo-wrap h2,
+.elpolo-wrap h3,
+.elpolo-wrap p,
+.elpolo-wrap span,
+.elpolo-wrap div,
+.elpolo-wrap label,
+.elpolo-wrap button,
+.elpolo-wrap input,
+.elpolo-wrap textarea,
+.elpolo-wrap a {
+	font-family: var(--elpolo-font);
+	text-transform: none !important;
+	letter-spacing: normal !important;
 }
 
-/* Tarjeta */
-.elpolo-card {
+.elpolo-wrap h1,
+.elpolo-wrap h2,
+.elpolo-wrap h3,
+.elpolo-wrap p {
+	margin: 0;
+	padding: 0;
+	font-weight: normal;
+	line-height: 1.4;
+	color: var(--elpolo-text);
+	background: none;
+}
+
+.elpolo-wrap button {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	margin: 0;
+	background: none;
+	border: none;
+	box-shadow: none;
+	color: inherit;
+	font: inherit;
+	line-height: normal;
+	text-decoration: none;
+	cursor: pointer;
+	width: auto;
+	min-height: 0;
+}
+
+.elpolo-wrap input,
+.elpolo-wrap textarea {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	margin: 0;
+	max-width: 100%;
+	font: inherit;
+	color: var(--elpolo-text);
+	box-shadow: none;
+}
+
+.elpolo-wrap a {
+	box-shadow: none;
+}
+
+/* =====================================================================
+ * TARJETA
+ * ================================================================== */
+.elpolo-wrap .elpolo-card {
 	background: var(--elpolo-card);
+	border: 1px solid var(--elpolo-line);
 	border-radius: var(--elpolo-radius);
 	overflow: hidden;
 	box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
-	border: 1px solid var(--elpolo-line);
 }
 
 /* Encabezado negro con logo */
-.elpolo-header {
+.elpolo-wrap .elpolo-header {
 	background: var(--elpolo-primary);
-	padding: 26px 24px;
+	padding: 24px;
 	text-align: center;
 }
 
-.elpolo-header__logo {
+.elpolo-wrap .elpolo-header__logo {
 	display: inline-block;
+	width: auto;
 	max-width: 150px;
 	height: auto;
+	margin: 0 auto;
 	border: 0;
+	background: none;
 }
 
-.elpolo-header__brand {
+.elpolo-wrap .elpolo-header__brand {
+	display: inline-block;
 	color: #ffffff;
 	font-size: 20px;
 	font-weight: bold;
-	letter-spacing: 2px;
-	text-transform: uppercase;
 }
 
 /* Cuerpo */
-.elpolo-body {
-	padding: 40px 32px 44px;
+.elpolo-wrap .elpolo-body {
+	padding: 36px 30px 40px;
 }
 
-.elpolo-body--center {
+.elpolo-wrap .elpolo-body--center {
 	text-align: center;
 }
 
-.elpolo-title {
-	margin: 0 0 14px;
-	font-size: 24px;
-	line-height: 1.3;
-	font-weight: bold;
+.elpolo-wrap .elpolo-title {
+	margin: 0 0 12px;
+	font-size: 22px;
+	line-height: 1.25;
+	font-weight: 700;
 	color: var(--elpolo-text);
 	text-align: center;
 }
 
-.elpolo-intro {
-	margin: 0 auto 32px;
+.elpolo-wrap .elpolo-intro {
+	margin: 0 auto 30px;
 	max-width: 520px;
 	font-size: 15px;
-	color: #444444;
+	line-height: 1.6;
+	color: #555555;
 	text-align: center;
 }
 
-/* Preguntas */
-.elpolo-question {
-	margin-bottom: 34px;
+/* =====================================================================
+ * PREGUNTAS
+ * ================================================================== */
+.elpolo-wrap .elpolo-question {
+	margin: 0 0 30px;
+	text-align: left;
 }
 
-.elpolo-question__label {
-	margin: 0 0 16px;
+.elpolo-wrap .elpolo-question__label {
+	margin: 0 0 14px;
 	font-size: 15px;
-	font-weight: bold;
+	font-weight: 700;
+	line-height: 1.4;
 	color: var(--elpolo-text);
+}
+
+.elpolo-wrap .elpolo-req {
+	color: #c0392b;
 }
 
 /* Caritas */
-.elpolo-faces {
+.elpolo-wrap .elpolo-faces {
 	display: flex;
-	flex-wrap: wrap;
+	flex-wrap: nowrap;
 	justify-content: center;
-	gap: 6px;
+	gap: 8px;
 }
 
-.elpolo-face {
+.elpolo-wrap .elpolo-face {
 	flex: 1 1 0;
-	min-width: 64px;
+	min-width: 0;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	gap: 8px;
-	padding: 12px 6px;
-	background: var(--elpolo-soft);
-	border: 2px solid transparent;
+	padding: 12px 4px;
+	background: var(--elpolo-soft) !important;
+	border: 2px solid transparent !important;
 	border-radius: 14px;
-	cursor: pointer;
 	transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-	font-family: var(--elpolo-font);
 }
 
-.elpolo-face:hover {
-	background: #f2f2f2;
+.elpolo-wrap .elpolo-face:hover {
+	background: #eeeeee !important;
 	transform: translateY(-2px);
 }
 
-.elpolo-face__emoji {
-	font-size: 34px;
+.elpolo-wrap .elpolo-face__emoji {
+	font-size: 30px;
 	line-height: 1;
-	filter: grayscale(35%);
+	filter: grayscale(40%);
 	transition: filter 0.15s ease, transform 0.15s ease;
 }
 
-.elpolo-face__text {
-	font-size: 11px;
+.elpolo-wrap .elpolo-face__text {
+	font-size: 10px;
+	line-height: 1.2;
 	color: var(--elpolo-muted);
 	text-align: center;
-	line-height: 1.2;
 }
 
-.elpolo-face.is-selected {
-	border-color: var(--elpolo-primary);
-	background: #ffffff;
+.elpolo-wrap .elpolo-face.is-selected {
+	background: #ffffff !important;
+	border-color: var(--elpolo-primary) !important;
 	transform: translateY(-2px);
-	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
 
-.elpolo-face.is-selected .elpolo-face__emoji {
+.elpolo-wrap .elpolo-face.is-selected .elpolo-face__emoji {
 	filter: grayscale(0%);
 	transform: scale(1.12);
 }
 
-.elpolo-face.is-selected .elpolo-face__text {
+.elpolo-wrap .elpolo-face.is-selected .elpolo-face__text {
 	color: var(--elpolo-text);
 	font-weight: bold;
 }
 
 /* Aspectos */
-.elpolo-aspect {
+.elpolo-wrap .elpolo-aspect {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
@@ -175,171 +252,169 @@
 	border-bottom: 1px solid var(--elpolo-line);
 }
 
-.elpolo-aspect:last-child {
+.elpolo-wrap .elpolo-aspect:last-child {
 	border-bottom: none;
 }
 
-.elpolo-aspect__name {
+.elpolo-wrap .elpolo-aspect__name {
 	font-size: 14px;
-	font-weight: bold;
+	font-weight: 700;
 	color: var(--elpolo-text);
 }
 
-.elpolo-aspect__options {
+.elpolo-wrap .elpolo-aspect__options {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 6px;
 }
 
 /* Pills */
-.elpolo-pill {
+.elpolo-wrap .elpolo-pill {
 	padding: 7px 14px;
-	background: #ffffff;
-	border: 1px solid var(--elpolo-line);
+	background: #ffffff !important;
+	border: 1px solid var(--elpolo-line) !important;
 	border-radius: 20px;
 	font-size: 13px;
 	color: #555555;
-	cursor: pointer;
 	transition: all 0.15s ease;
-	font-family: var(--elpolo-font);
 }
 
-.elpolo-pill:hover {
-	border-color: #b5b5b5;
+.elpolo-wrap .elpolo-pill:hover {
+	border-color: #b5b5b5 !important;
 }
 
-.elpolo-pill.is-selected {
-	background: var(--elpolo-primary);
-	border-color: var(--elpolo-primary);
+.elpolo-wrap .elpolo-pill.is-selected {
+	background: var(--elpolo-primary) !important;
+	border-color: var(--elpolo-primary) !important;
 	color: #ffffff;
 }
 
 /* Chips */
-.elpolo-chips {
+.elpolo-wrap .elpolo-chips {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 10px;
 }
 
-.elpolo-chip {
+.elpolo-wrap .elpolo-chip {
 	padding: 10px 18px;
-	background: #ffffff;
-	border: 1px solid var(--elpolo-line);
+	background: #ffffff !important;
+	border: 1px solid var(--elpolo-line) !important;
 	border-radius: 24px;
 	font-size: 14px;
 	color: #444444;
-	cursor: pointer;
 	transition: all 0.15s ease;
-	font-family: var(--elpolo-font);
 }
 
-.elpolo-chip:hover {
-	border-color: #b5b5b5;
+.elpolo-wrap .elpolo-chip:hover {
+	border-color: #b5b5b5 !important;
 	transform: translateY(-1px);
 }
 
-.elpolo-chip.is-selected {
-	background: var(--elpolo-primary);
-	border-color: var(--elpolo-primary);
+.elpolo-wrap .elpolo-chip.is-selected {
+	background: var(--elpolo-primary) !important;
+	border-color: var(--elpolo-primary) !important;
 	color: #ffffff;
 }
 
-/* Textarea */
-.elpolo-textarea {
+/* Textarea / input */
+.elpolo-wrap .elpolo-textarea,
+.elpolo-wrap .elpolo-input {
+	display: block;
 	width: 100%;
 	padding: 14px;
-	border: 1px solid #cccccc;
+	border: 1px solid #cccccc !important;
 	border-radius: 10px;
-	background: var(--elpolo-soft);
-	font-family: var(--elpolo-font);
+	background: var(--elpolo-soft) !important;
 	font-size: 14px;
 	color: var(--elpolo-text);
-	resize: vertical;
-	transition: border-color 0.15s ease;
+	line-height: 1.5;
 }
 
-.elpolo-textarea:focus {
+.elpolo-wrap .elpolo-textarea {
+	resize: vertical;
+	min-height: 96px;
+}
+
+.elpolo-wrap .elpolo-textarea:focus,
+.elpolo-wrap .elpolo-input:focus {
 	outline: none;
-	border-color: var(--elpolo-primary);
-	background: #ffffff;
+	border-color: var(--elpolo-primary) !important;
+	background: #ffffff !important;
 }
 
 /* Campos opcionales */
-.elpolo-optional {
+.elpolo-wrap .elpolo-optional {
 	display: grid;
 	gap: 16px;
-	padding: 24px;
+	padding: 22px;
 	background: var(--elpolo-soft);
 	border-radius: 12px;
 }
 
-.elpolo-field {
+.elpolo-wrap .elpolo-field {
 	display: flex;
 	flex-direction: column;
 	gap: 6px;
 }
 
-.elpolo-field label {
+.elpolo-wrap .elpolo-field label {
 	font-size: 13px;
-	font-weight: bold;
+	font-weight: 700;
 	color: var(--elpolo-text);
 }
 
-.elpolo-field input {
+.elpolo-wrap .elpolo-field input {
+	display: block;
 	width: 100%;
 	padding: 12px 14px;
-	border: 1px solid #cccccc;
+	border: 1px solid #cccccc !important;
 	border-radius: 10px;
-	background: #ffffff;
-	font-family: var(--elpolo-font);
+	background: #ffffff !important;
 	font-size: 14px;
 	color: var(--elpolo-text);
-	transition: border-color 0.15s ease;
 }
 
-.elpolo-field input:focus {
+.elpolo-wrap .elpolo-field input:focus {
 	outline: none;
-	border-color: var(--elpolo-primary);
+	border-color: var(--elpolo-primary) !important;
 }
 
 /* Botón principal */
-.elpolo-submit-row {
+.elpolo-wrap .elpolo-submit-row {
 	text-align: center;
-	margin-top: 8px;
+	margin-top: 6px;
 }
 
-.elpolo-btn {
+.elpolo-wrap .elpolo-btn {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
 	gap: 10px;
 	padding: 15px 40px;
-	border: none;
+	border: none !important;
 	border-radius: 30px;
-	font-family: var(--elpolo-font);
 	font-size: 15px;
-	font-weight: bold;
-	cursor: pointer;
-	text-decoration: none;
+	font-weight: 700;
 	transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
 }
 
-.elpolo-btn--primary {
-	background: var(--elpolo-primary);
-	color: #ffffff;
+.elpolo-wrap .elpolo-btn--primary {
+	background: var(--elpolo-primary) !important;
+	color: #ffffff !important;
 }
 
-.elpolo-btn--primary:hover {
+.elpolo-wrap .elpolo-btn--primary:hover {
 	transform: translateY(-2px);
 	box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
 }
 
-.elpolo-submit.is-loading {
+.elpolo-wrap .elpolo-submit.is-loading {
 	opacity: 0.75;
 	cursor: progress;
 }
 
-.elpolo-submit__spinner {
+.elpolo-wrap .elpolo-submit__spinner {
 	display: none;
 	width: 16px;
 	height: 16px;
@@ -349,7 +424,7 @@
 	animation: elpolo-spin 0.7s linear infinite;
 }
 
-.elpolo-submit.is-loading .elpolo-submit__spinner {
+.elpolo-wrap .elpolo-submit.is-loading .elpolo-submit__spinner {
 	display: inline-block;
 }
 
@@ -360,18 +435,18 @@
 }
 
 /* Errores */
-.elpolo-error {
+.elpolo-wrap .elpolo-error {
 	display: none;
 	margin: 10px 0 0;
 	font-size: 13px;
 	color: #c0392b;
 }
 
-.elpolo-error.is-visible {
+.elpolo-wrap .elpolo-error.is-visible {
 	display: block;
 }
 
-.elpolo-form-error {
+.elpolo-wrap .elpolo-form-error {
 	margin: 16px 0 0;
 	text-align: center;
 	font-size: 14px;
@@ -379,15 +454,17 @@
 	min-height: 1px;
 }
 
-/* Vista de agradecimiento */
-.elpolo-thanks {
+/* =====================================================================
+ * AGRADECIMIENTO
+ * ================================================================== */
+.elpolo-wrap .elpolo-thanks {
 	text-align: center;
-	padding: 20px 8px;
+	padding: 16px 4px;
 }
 
-.elpolo-thanks__icon {
-	width: 68px;
-	height: 68px;
+.elpolo-wrap .elpolo-thanks__icon {
+	width: 64px;
+	height: 64px;
 	margin: 0 auto 20px;
 	display: flex;
 	align-items: center;
@@ -395,130 +472,133 @@
 	background: var(--elpolo-primary);
 	color: #ffffff;
 	border-radius: 50%;
-	font-size: 32px;
+	font-size: 30px;
 	line-height: 1;
 }
 
-.elpolo-thanks__title {
+.elpolo-wrap .elpolo-thanks__title {
 	margin: 0 0 12px;
-	font-size: 22px;
+	font-size: 21px;
+	font-weight: 700;
 	color: var(--elpolo-text);
 }
 
-.elpolo-thanks__text {
-	margin: 0 auto 28px;
+.elpolo-wrap .elpolo-thanks__text {
+	margin: 0 auto 26px;
 	max-width: 480px;
 	font-size: 15px;
-	color: #444444;
+	color: #555555;
 }
 
-.elpolo-thanks__reviews {
-	margin-top: 8px;
-}
-
-/* Tarjetas de reseña */
-.elpolo-review-cards {
+/* =====================================================================
+ * TARJETAS DE RESEÑA
+ * ================================================================== */
+.elpolo-wrap .elpolo-review-cards {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
 	gap: 16px;
-	margin: 10px 0 30px;
+	margin: 6px 0 28px;
 }
 
-.elpolo-review-card {
+.elpolo-wrap .elpolo-review-card {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 10px;
+	gap: 12px;
 	width: 172px;
 	padding: 24px 18px;
 	background: #ffffff;
 	border: 1px solid var(--elpolo-line);
 	border-radius: var(--elpolo-radius);
-	text-decoration: none;
-	color: var(--elpolo-text);
+	text-decoration: none !important;
+	color: var(--elpolo-text) !important;
 	transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.elpolo-review-card:hover {
+.elpolo-wrap .elpolo-review-card:hover {
 	transform: translateY(-4px);
 	box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
 	border-color: #d0d0d0;
 }
 
-.elpolo-review-card__logo {
+.elpolo-wrap .elpolo-review-card__logo {
 	display: flex;
 	align-items: center;
 	justify-content: center;
 	height: 44px;
 }
 
-.elpolo-review-card__logo svg {
+.elpolo-wrap .elpolo-review-card__logo svg,
+.elpolo-wrap .elpolo-review-card__logo img {
 	display: block;
+	max-height: 44px;
+	width: auto;
 }
 
-.elpolo-review-card__name {
+.elpolo-wrap .elpolo-custom-logo {
+	max-width: 90px;
+	max-height: 44px;
+	object-fit: contain;
+}
+
+.elpolo-wrap .elpolo-review-card__name {
 	font-size: 15px;
-	font-weight: bold;
+	font-weight: 700;
 	color: var(--elpolo-text);
 }
 
-.elpolo-review-card__cta {
+.elpolo-wrap .elpolo-review-card__cta {
 	font-size: 12px;
 	color: #ffffff;
 	background: var(--elpolo-primary);
 	padding: 6px 16px;
 	border-radius: 18px;
-	transition: opacity 0.15s ease;
 }
 
-.elpolo-review-card:hover .elpolo-review-card__cta {
-	opacity: 0.85;
-}
-
-/* Texto final reseñas */
-.elpolo-reviews-final {
-	margin: 8px auto 0;
+.elpolo-wrap .elpolo-reviews-final {
+	margin: 6px auto 0;
 	max-width: 480px;
 	font-size: 14px;
 	color: var(--elpolo-muted);
 	text-align: center;
 }
 
-/* Responsive */
+/* =====================================================================
+ * RESPONSIVE
+ * ================================================================== */
 @media (max-width: 560px) {
-	.elpolo-body {
-		padding: 30px 20px 34px;
+	.elpolo-wrap .elpolo-body {
+		padding: 28px 18px 32px;
 	}
 
-	.elpolo-title {
-		font-size: 21px;
+	.elpolo-wrap .elpolo-title {
+		font-size: 20px;
 	}
 
-	.elpolo-faces {
+	.elpolo-wrap .elpolo-faces {
 		gap: 4px;
 	}
 
-	.elpolo-face {
-		min-width: 58px;
-		padding: 10px 4px;
+	.elpolo-wrap .elpolo-face {
+		padding: 10px 2px;
 	}
 
-	.elpolo-face__emoji {
-		font-size: 28px;
+	.elpolo-wrap .elpolo-face__emoji {
+		font-size: 26px;
 	}
 
-	.elpolo-face__text {
-		font-size: 10px;
+	.elpolo-wrap .elpolo-face__text {
+		font-size: 9px;
 	}
 
-	.elpolo-aspect {
+	.elpolo-wrap .elpolo-aspect {
 		flex-direction: column;
 		align-items: flex-start;
 	}
 
-	.elpolo-review-card {
+	.elpolo-wrap .elpolo-review-card {
 		width: 100%;
-		max-width: 260px;
+		max-width: 280px;
 	}
 }

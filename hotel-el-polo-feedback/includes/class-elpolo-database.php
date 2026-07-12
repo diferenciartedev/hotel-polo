@@ -60,6 +60,7 @@ class Elpolo_Feedback_Database {
 			enjoyed_options text NULL,
 			improvement_comment text NULL,
 			return_intention varchar(30) NOT NULL DEFAULT '',
+			answers_json longtext NULL,
 			ip_address varchar(45) NOT NULL DEFAULT '',
 			user_agent varchar(255) NOT NULL DEFAULT '',
 			PRIMARY KEY  (id),
@@ -94,6 +95,7 @@ class Elpolo_Feedback_Database {
 			'enjoyed_options'    => '',
 			'improvement_comment' => '',
 			'return_intention'   => '',
+			'answers_json'       => '',
 			'ip_address'         => '',
 			'user_agent'         => '',
 		);
@@ -114,6 +116,7 @@ class Elpolo_Feedback_Database {
 			'%s', // enjoyed_options.
 			'%s', // improvement_comment.
 			'%s', // return_intention.
+			'%s', // answers_json.
 			'%s', // ip_address.
 			'%s', // user_agent.
 		);
@@ -133,6 +136,7 @@ class Elpolo_Feedback_Database {
 			'enjoyed_options'     => $data['enjoyed_options'],
 			'improvement_comment' => $data['improvement_comment'],
 			'return_intention'    => $data['return_intention'],
+			'answers_json'        => $data['answers_json'],
 			'ip_address'          => $data['ip_address'],
 			'user_agent'          => $data['user_agent'],
 		);
